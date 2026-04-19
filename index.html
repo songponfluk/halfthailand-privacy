@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>นโยบายความเป็นส่วนตัว — ปฏิทินไทย</title>
+  <style>
+    :root {
+      --saffron: #D97706;
+      --saffron-light: #FFF8EC;
+      --brown-dark: #3E2723;
+      --brown-mid: #795548;
+      --text: #1a1a1a;
+      --muted: #666;
+      --border: #E8C98A;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
+      background: var(--saffron-light);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #FFB74D 0%, #D97706 100%);
+      color: white;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+
+    header .icon { font-size: 52px; margin-bottom: 12px; }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.88;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--saffron);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p { margin-bottom: 12px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #E8F5E9;
+      color: #2E7D32;
+      border-radius: 20px;
+      padding: 3px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin: 4px 4px 4px 0;
+    }
+
+    .badge.red {
+      background: #FFEBEE;
+      color: #C62828;
+    }
+
+    .highlight {
+      background: #FFF8EC;
+      border-left: 4px solid var(--saffron);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+      font-size: 15px;
+    }
+
+    .updated {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    a { color: var(--saffron); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 20px; }
+      .card { padding: 20px 16px; }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header>
+  <div class="icon">🙏</div>
+  <h1>นโยบายความเป็นส่วนตัว<br>ปฏิทินไทย - วันพระ ฤกษ์ดี ดวงวันนี้</h1>
+  <p>Privacy Policy — Thai Calendar App (com.spdev.halfthailand)</p>
+</header>
+
+<div class="container">
+
+  <!-- ข้อมูลที่เก็บ -->
+  <div class="card">
+    <h2>📋 ข้อมูลที่แอพเก็บและไม่เก็บ</h2>
+
+    <p><strong>❌ ข้อมูลที่เราไม่เก็บ</strong></p>
+    <ul>
+      <li>ชื่อ-นามสกุล</li>
+      <li>อีเมล / เบอร์โทรศัพท์</li>
+      <li>ที่อยู่ / ตำแหน่ง GPS</li>
+      <li>รายชื่อผู้ติดต่อ</li>
+      <li>รูปภาพ / ไฟล์</li>
+      <li>บัญชีผู้ใช้ / รหัสผ่าน</li>
+    </ul>
+
+    <p><strong>✅ ข้อมูลที่เก็บในเครื่อง (ไม่ส่งออก)</strong></p>
+    <ul>
+      <li>การตั้งค่าการแจ้งเตือน (เปิด/ปิด)</li>
+      <li>วันเกิดเป็นเลขวันในสัปดาห์ (จันทร์-อาทิตย์) สำหรับคำนวณดวง</li>
+      <li>จำนวนวัน streak การเช็กดวงต่อเนื่อง</li>
+      <li>สถานะการซื้อ "ปิดโฆษณา" (IAP)</li>
+    </ul>
+
+    <div class="highlight">
+      ข้อมูลทั้งหมดข้างต้นเก็บอยู่ในเครื่องของคุณเท่านั้น ผ่าน SharedPreferences
+      ไม่มีการส่งไปยังเซิร์ฟเวอร์ใดๆ ของเรา
+    </div>
+  </div>
+
+  <!-- Third-party -->
+  <div class="card">
+    <h2>🔗 บริการจากบุคคลที่สาม (Third-Party Services)</h2>
+
+    <p>แอพใช้บริการจากภายนอกดังนี้:</p>
+
+    <p><strong>Google AdMob</strong><br>
+    ใช้แสดงโฆษณาภายในแอพ Google อาจเก็บ Advertising ID และข้อมูลการโต้ตอบกับโฆษณา
+    เพื่อแสดงโฆษณาที่เกี่ยวข้อง ดูนโยบายของ Google ได้ที่
+    <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+
+    <p><strong>Google Fonts</strong><br>
+    ดาวน์โหลดฟอนต์ Sarabun / Prompt ครั้งแรกจาก Google Servers ซึ่ง Google
+    อาจบันทึก IP address ตามนโยบายปกติ</p>
+
+    <p><strong>Google Play Billing (IAP)</strong><br>
+    หากซื้อ "ปิดโฆษณา" ข้อมูลการชำระเงินจัดการโดย Google Play โดยตรง
+    เราไม่ได้รับหรือเก็บข้อมูลบัตรเครดิตใดๆ</p>
+  </div>
+
+  <!-- Permission -->
+  <div class="card">
+    <h2>🔔 สิทธิ์ที่แอพขอ (Permissions)</h2>
+
+    <p>
+      <span class="badge">INTERNET</span>
+      สำหรับโหลดโฆษณา (AdMob) และฟอนต์ (Google Fonts)
+    </p>
+    <p>
+      <span class="badge">POST_NOTIFICATIONS</span>
+      สำหรับส่งการแจ้งเตือนดวงเช้า 06:30 และก่อนวันพระ
+    </p>
+    <p>
+      <span class="badge">SCHEDULE_EXACT_ALARM</span>
+      สำหรับตั้งเวลาแจ้งเตือนล่วงหน้าได้แม่นยำ
+    </p>
+    <p>
+      <span class="badge">RECEIVE_BOOT_COMPLETED</span>
+      เพื่อตั้งค่าแจ้งเตือนใหม่หลังรีสตาร์ทโทรศัพท์
+    </p>
+    <p>
+      <span class="badge red">ไม่ขอ</span> Camera &nbsp;
+      <span class="badge red">ไม่ขอ</span> Location &nbsp;
+      <span class="badge red">ไม่ขอ</span> Contacts &nbsp;
+      <span class="badge red">ไม่ขอ</span> Microphone
+    </p>
+  </div>
+
+  <!-- children -->
+  <div class="card">
+    <h2>👶 การคุ้มครองเด็ก</h2>
+    <p>
+      แอพนี้ไม่ได้ออกแบบมาสำหรับเด็กอายุต่ำกว่า 13 ปีโดยเฉพาะ
+      เราไม่เก็บข้อมูลส่วนบุคคลจากเด็กโดยรู้เห็น
+      หากคุณเชื่อว่ามีการเก็บข้อมูลของเด็กโดยไม่ตั้งใจ กรุณาติดต่อเราทันที
+    </p>
+  </div>
+
+  <!-- data safety -->
+  <div class="card">
+    <h2>🛡️ ความปลอดภัยของข้อมูล</h2>
+    <ul>
+      <li>ข้อมูลการตั้งค่าเก็บใน SharedPreferences บนเครื่องเท่านั้น</li>
+      <li>ไม่มีการส่งข้อมูลผ่าน network ยกเว้น AdMob และ Google Fonts ที่ระบุไว้</li>
+      <li>ไม่มี backend server ของแอพ</li>
+      <li>ไม่มีการ share ข้อมูลกับบุคคลที่สามนอกจาก AdMob และ Google Play Billing</li>
+    </ul>
+  </div>
+
+  <!-- disclaimer -->
+  <div class="card">
+    <h2>⚠️ ข้อจำกัดความรับผิดชอบ</h2>
+    <p>
+      ข้อมูลดวง ฤกษ์ดี สีเสื้อมงคล และเลขมงคล ในแอพนี้
+      นำเสนอเพื่อ<strong>ความบันเทิงตามความเชื่อพื้นบ้านเท่านั้น</strong>
+      ไม่ใช่การพยากรณ์ทางโหราศาสตร์ที่รับรองความแม่นยำ
+      ผู้พัฒนาไม่รับผิดชอบต่อการตัดสินใจใดๆ ที่อ้างอิงข้อมูลจากแอพ
+    </p>
+  </div>
+
+  <!-- contact -->
+  <div class="card">
+    <h2>📧 ติดต่อเรา</h2>
+    <p>
+      หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ สามารถติดต่อได้ที่:<br>
+      <strong>Email:</strong> <a href="mailto:spdev.app@gmail.com">spdev.app@gmail.com</a><br>
+      <strong>Developer:</strong> SP Dev<br>
+      <strong>App:</strong> ปฏิทินไทย (com.spdev.halfthailand)
+    </p>
+  </div>
+
+  <!-- changes -->
+  <div class="card">
+    <h2>🔄 การเปลี่ยนแปลงนโยบาย</h2>
+    <p>
+      เราอาจปรับปรุงนโยบายความเป็นส่วนตัวนี้เป็นครั้งคราว
+      การเปลี่ยนแปลงสำคัญจะแจ้งผ่านการอัพเดทแอพหรือหน้านี้
+      การใช้งานแอพต่อไปหลังการเปลี่ยนแปลงถือว่ายอมรับนโยบายใหม่
+    </p>
+  </div>
+
+  <div class="updated">
+    มีผลบังคับใช้ตั้งแต่ 18 เมษายน 2569 (2026)<br>
+    <small>Last updated: April 18, 2026</small>
+  </div>
+
+</div>
+
+</body>
+</html>
